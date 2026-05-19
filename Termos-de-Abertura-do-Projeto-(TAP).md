@@ -20,7 +20,7 @@ O projeto consiste em uma página web que consulta um CEP em uma API pública e 
 Hugo Alves Vieira - front - Junior
 
 ### Gerente do projeto 
-Fernando leonid
+Fernando leonid - senior
 
 ### Premissa e requisições 
 
