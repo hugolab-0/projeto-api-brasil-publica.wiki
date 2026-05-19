@@ -47,10 +47,14 @@ Facilitar o preenchimento de endereços por meio da consulta automática de CEP 
 | finalização | 1 dia |
 
 ### Riscos
-* API ficar indisponível;
-* CEP inválido não retornar dados;
-* Erros de integração com JavaScript;
-* Problemas no preenchimento automático.
+* API ficar indisponível:
+- é necessário ter uma api reserva; 
+* CEP inválido não retornar dados:
+- realizar uma validação para CEPs existentes;
+* Erros de integração com JavaScript:
+- verificar existe função com o mesmo nome, cominho esta correto ou se a  função esta no export;
+* Problemas no preenchimento automático:
+- Mensagens de erro caso o CEP seja invalido e revisão das funções; 
 
 ### Fluxo de Caixa do Projeto
 
