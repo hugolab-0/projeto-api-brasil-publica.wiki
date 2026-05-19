@@ -17,10 +17,10 @@ Esse projeto visa facilitar o preenchimento das informações necessárias pra o
 O projeto consiste em uma página web que consulta um CEP em uma API pública e preenche automaticamente os campos do endereço. O sistema utiliza HTML, CSS e JavaScript, contando com campo para digitação do CEP, integração com API pública, validação do CEP e preenchimento automático das informações do endereço.
 
 ### Equipe do projeto
-hugo
+Hugo Alves Vieira - front - Junior
 
 ### Gerente do projeto 
-hugo
+Fernando leonid
 
 ### Premissa e requisições 
 
