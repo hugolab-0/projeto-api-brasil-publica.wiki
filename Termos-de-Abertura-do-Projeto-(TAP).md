@@ -32,14 +32,19 @@ Facilitar o preenchimento de endereços por meio da consulta automática de CEP 
 * Preenchimento automático dos campos;
 * Validação de CEP;
 * Projeto final funcional.
-
-### Entregáveis
 ---
 
 ### Marcos
 | marcos | previsão |
 | -----: | ----: | 
 | planejamento do projeto | 1 dia |
+| -----: | ----: | 
+| criação da interface | 3 dias |
+| implementação com a api | 2 dias |
+| preenchimento automatico | 1 dia |
+| tratamento de erros | 2 dias | 
+| testes | 1 dia |
+| finalização | 1 dia |
 
 ### Riscos
 * API ficar indisponível;
